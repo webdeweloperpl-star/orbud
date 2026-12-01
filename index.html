@@ -188,7 +188,7 @@ p{text-wrap:pretty}
 .about__sign small{display:block;font:500 14px var(--f);text-transform:none;letter-spacing:0;color:var(--muted)}
 
 /* ===== realizacje ===== */
-.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gal{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
 .gal figure{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/3;border:1px solid var(--line)}
 .gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
 .gal figure:hover img{transform:scale(1.05)}
@@ -231,6 +231,8 @@ p{text-wrap:pretty}
   .about__grid{grid-template-columns:1fr;gap:40px}
   .about__img{aspect-ratio:4/3}
   .gal{grid-template-columns:repeat(2,1fr)}
+  /* nieparzysta liczba zdjęć: ostatnie na całą szerokość, zamiast samotnego kafla */
+  .gal figure:last-child:nth-child(odd){grid-column:1/-1;aspect-ratio:8/3}
   .fab{display:grid}
 }
 @media (max-width:768px){
@@ -477,12 +479,14 @@ p{text-wrap:pretty}
       <figure class="fade"><img src="images/real-2.webp" alt="Duże antracytowe przeszklenie zamontowane w nowym domu" loading="lazy"><figcaption>Duże przeszklenia</figcaption></figure>
       <figure class="fade"><img src="images/real-3.webp" alt="Nowe okna zamontowane w budowanym domu" loading="lazy"><figcaption>Okna w nowym domu</figcaption></figure>
       <figure class="fade"><img src="images/real-4.webp" alt="Drzwi wejściowe w okleinie drewnopodobnej w domu z bali" loading="lazy"><figcaption>Drzwi wejściowe</figcaption></figure>
+      <figure class="fade"><img src="images/real-5.webp" alt="Świeżo zamontowane duże okno w folii ochronnej, z widokiem na jezioro" loading="lazy"><figcaption>Okno z widokiem na jezioro</figcaption></figure>
     </div>
     <div class="gal__dots" aria-label="Wybierz zdjęcie">
       <button type="button" aria-label="Zdjęcie 1: drzwi tarasowe przesuwne" aria-current="true"></button>
       <button type="button" aria-label="Zdjęcie 2: duże przeszklenia"></button>
       <button type="button" aria-label="Zdjęcie 3: okna w nowym domu"></button>
       <button type="button" aria-label="Zdjęcie 4: drzwi wejściowe"></button>
+      <button type="button" aria-label="Zdjęcie 5: okno z widokiem na jezioro"></button>
     </div>
   </div>
 </section>
